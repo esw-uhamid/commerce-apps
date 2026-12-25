@@ -87,5 +87,13 @@
   "esw-sfnext": {
     "name": "ESW",
     "description": "ESW-Integration für grenzüberschreitende Preise, Checkout und Auftragsabwicklung in Storefront Next."
+  },
+  "custom-consent-management": {
+    "name": "Benutzerdefinierte Einwilligungsverwaltung",
+    "description": "Konfigurieren Sie eine benutzerdefinierte Einwilligungsverwaltungsintegration mit Ihren eigenen APIs."
+  },
+  "custom-media": {
+    "name": "Benutzerdefinierte Medien",
+    "description": "Konfigurieren Sie eine benutzerdefinierte Medienintegration mit Ihren eigenen APIs."
   }
 }
